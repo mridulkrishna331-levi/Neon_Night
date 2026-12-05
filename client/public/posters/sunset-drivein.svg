@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090b1a"/>
+      <stop offset="55%" stop-color="#28114b"/>
+      <stop offset="100%" stop-color="#ff2e93"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffbe0b"/>
+      <stop offset="55%" stop-color="#ff6b35"/>
+      <stop offset="100%" stop-color="#ff2e93"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="400" cy="240" r="115" fill="url(#sun)"/>
+  <rect x="270" y="245" width="260" height="8" fill="#28114b"/>
+  <rect x="270" y="264" width="260" height="10" fill="#28114b"/>
+  <rect x="270" y="286" width="260" height="13" fill="#28114b"/>
+  <rect x="0" y="320" width="800" height="180" fill="#080a16"/>
+  <g stroke="#00f0ff" stroke-opacity="0.45" stroke-width="1.5">
+    <line x1="0" y1="340" x2="800" y2="340"/>
+    <line x1="0" y1="370" x2="800" y2="370"/>
+    <line x1="0" y1="410" x2="800" y2="410"/>
+    <line x1="0" y1="460" x2="800" y2="460"/>
+    <line x1="400" y1="320" x2="100" y2="500"/>
+    <line x1="400" y1="320" x2="250" y2="500"/>
+    <line x1="400" y1="320" x2="400" y2="500"/>
+    <line x1="400" y1="320" x2="550" y2="500"/>
+    <line x1="400" y1="320" x2="700" y2="500"/>
+  </g>
+  <rect x="255" y="135" width="290" height="155" rx="8" fill="#0d1124" stroke="#00f0ff" stroke-width="4"/>
+  <rect x="270" y="150" width="260" height="115" rx="4" fill="#181236"/>
+  <polygon points="382,182 382,232 428,207" fill="#ff2e93"/>
+  <path d="M90,320 Q110,230 140,185 M140,185 Q100,175 80,200 M140,185 Q125,150 100,160 M140,185 Q165,155 185,180 M140,185 Q175,185 190,210" stroke="#050711" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M700,320 Q680,240 650,195 M650,195 Q690,185 710,210 M650,195 Q665,160 690,170 M650,195 Q625,165 605,190 M650,195 Q615,195 600,220" stroke="#050711" stroke-width="8" fill="none" stroke-linecap="round"/>
+</svg>

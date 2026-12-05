@@ -1,0 +1,42 @@
+:root {
+  /* Core 1980s Miami Sunset & Deep Navy Surfaces */
+  --bg-deep: #070914;
+  --bg-base: #0b0e1f;
+  --bg-surface: #121732;
+  --bg-surface-elevated: #191f42;
+  --bg-glass: rgba(16, 20, 44, 0.82);
+
+  /* Text Hierarchy */
+  --text-primary: #f6f7ff;
+  --text-secondary: #b6bce0;
+  --text-muted: #7f87b2;
+
+  /* Neon & Sunset Accents */
+  --neon-pink: #ff2e93;
+  --neon-cyan: #00f0ff;
+  --neon-purple: #9d4edd;
+  --sunset-amber: #ff8c42;
+  --sunset-gold: #ffd166;
+  --success: #2ee59d;
+  --danger: #ff4d6d;
+
+  /* Gradients */
+  --grad-sunset: linear-gradient(135deg, #ff8c42 0%, #ff2e93 52%, #7b2cbf 100%);
+  --grad-neon-line: linear-gradient(90deg, #00f0ff 0%, #ff2e93 100%);
+
+  /* Borders & Glows */
+  --border-subtle: rgba(160, 174, 255, 0.16);
+  --border-neon: rgba(0, 240, 255, 0.42);
+  --glow-pink: 0 0 24px rgba(255, 46, 147, 0.28);
+  --glow-cyan: 0 0 22px rgba(0, 240, 255, 0.22);
+
+  /* Typography & Radii */
+  --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+}

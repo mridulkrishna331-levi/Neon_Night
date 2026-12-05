@@ -1,0 +1,110 @@
+.ticket-wrapper {
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ticket-banner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.ticket-check {
+  color: var(--success);
+  flex-shrink: 0;
+}
+
+.ticket-banner p {
+  margin: 4px 0 0;
+  color: var(--text-secondary);
+}
+
+.ticket-pass {
+  display: grid;
+  grid-template-columns: 1fr 210px;
+  overflow: hidden;
+  border-color: rgba(0, 240, 255, 0.35);
+}
+
+.ticket-pass-main {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ticket-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ticket-details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.ticket-details-grid strong {
+  display: block;
+}
+
+.ticket-total {
+  color: var(--sunset-gold);
+  font-size: 1.2rem;
+}
+
+.ticket-stub {
+  background: rgba(7, 9, 20, 0.72);
+  border-left: 2px dashed rgba(255, 46, 147, 0.45);
+  padding: 22px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.ticket-stub-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  color: var(--neon-pink);
+  font-weight: 700;
+}
+
+.ticket-code-box {
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(0, 240, 255, 0.35);
+  background: rgba(0, 240, 255, 0.08);
+  color: var(--neon-cyan);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.ticket-barcode {
+  width: 130px;
+  height: 34px;
+}
+
+.ticket-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+@media (max-width: 680px) {
+  .ticket-pass {
+    grid-template-columns: 1fr;
+  }
+  .ticket-stub {
+    border-left: none;
+    border-top: 2px dashed rgba(255, 46, 147, 0.45);
+  }
+}

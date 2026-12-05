@@ -1,0 +1,135 @@
+.seat-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.seat-quick-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.seat-quick-label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.seat-quick-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.seat-stage {
+  text-align: center;
+  padding: 8px 12px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, transparent, rgba(0, 240, 255, 0.18), transparent);
+  border-top: 2px solid var(--neon-cyan);
+  color: var(--neon-cyan);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+}
+
+.seat-grid-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.seat-row-label {
+  width: 18px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.seat-row-buttons {
+  display: grid;
+  gap: 7px;
+  flex: 1;
+}
+
+.seat-btn {
+  padding: 8px 4px;
+  border-radius: 7px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  border: 1px solid rgba(0, 240, 255, 0.35);
+  background: rgba(0, 240, 255, 0.08);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.14s ease, border-color 0.14s ease;
+}
+
+.seat-btn.available:hover:not(:disabled) {
+  transform: translateY(-1px);
+  border-color: var(--neon-cyan);
+  background: rgba(0, 240, 255, 0.2);
+}
+
+.seat-btn.selected {
+  background: var(--grad-sunset);
+  border-color: var(--neon-pink);
+  color: #ffffff;
+  box-shadow: 0 0 12px rgba(255, 46, 147, 0.45);
+}
+
+.seat-btn.booked {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.08);
+  color: var(--text-muted);
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+.seat-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.seat-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.seat-dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+}
+
+.seat-dot.available {
+  background: rgba(0, 240, 255, 0.18);
+  border: 1px solid var(--neon-cyan);
+}
+
+.seat-dot.selected {
+  background: var(--neon-pink);
+}
+
+.seat-dot.booked {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
