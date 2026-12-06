@@ -53,7 +53,14 @@ async function request(path, options = {}) {
     throw new ApiError(message, res.status, payload?.error?.details);
   }
 
-  return payload?.data ?? payload;
+  if (!payload) {
+    throw new ApiError(
+      'Backend API URL is not configured (received non-JSON response). Set VITE_API_URL in Vercel to your Render backend URL.',
+      res.status
+    );
+  }
+
+  return payload.data ?? payload;
 }
 
 export const api = {

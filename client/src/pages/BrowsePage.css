@@ -31,16 +31,17 @@
 
 .browse-search-icon {
   position: absolute;
-  left: 13px;
+  left: 14px;
   top: 50%;
   transform: translateY(-50%);
-  color: var(--text-muted);
+  color: var(--text-secondary);
+  z-index: 2;
   pointer-events: none;
 }
 
-.browse-search-input {
-  padding-left: 38px;
-  padding-right: 34px;
+.browse-search-box .browse-search-input {
+  padding-left: 42px;
+  padding-right: 36px;
 }
 
 .browse-clear-btn {
