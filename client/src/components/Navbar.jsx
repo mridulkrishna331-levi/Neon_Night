@@ -63,7 +63,7 @@ export function Navbar() {
           <div className="nn-nav-actions">
             <span
               className={`nn-live-pill nn-live-${status}`}
-              title={`Live Socket.IO status: ${status}`}
+              title={`Live updates: ${status}`}
             >
               <span className="nn-live-dot" />
               {status === 'connected' ? 'Live' : status}

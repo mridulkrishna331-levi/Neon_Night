@@ -142,26 +142,17 @@ export function AuthPage({ mode = 'login' }) {
           </button>
         </form>
 
-        <div className="auth-divider">
-          <span>or</span>
-        </div>
-
-        {capabilities.githubOAuth ? (
-          <a href="/api/auth/github" className="btn btn-secondary auth-github-btn">
-            <Github size={18} />
-            Continue with GitHub
-          </a>
-        ) : (
-          <div className="auth-oauth-note">
-            <Github size={17} />
-            <div>
-              <strong>GitHub OAuth (Optional)</strong>
-              <p>
-                Configure <code>GITHUB_CLIENT_ID</code> and <code>GITHUB_CLIENT_SECRET</code> in{' '}
-                <code>.env</code> to enable one-click GitHub login.
-              </p>
+        {capabilities.githubOAuth && (
+          <>
+            <div className="auth-divider">
+              <span>or</span>
             </div>
-          </div>
+
+            <a href="/api/auth/github" className="btn btn-secondary auth-github-btn">
+              <Github size={18} />
+              Continue with GitHub
+            </a>
+          </>
         )}
 
         <p className="auth-switch">

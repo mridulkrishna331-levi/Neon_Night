@@ -85,19 +85,19 @@ export function HomePage() {
                 <span className="badge badge-cyan">Live Seats</span>
               </div>
               <h3>Neon Nights Box Office</h3>
-              <p>Atomic seat locking · Instant Socket.IO sync · Digital ticket passes</p>
+              <p>Real-time seat selection · Instant digital passes · Verified venues</p>
               <div className="hero-pass-stats">
                 <div>
-                  <strong>Real-Time</strong>
-                  <span>Seat Sync</span>
+                  <strong>Instant</strong>
+                  <span>E-Tickets</span>
                 </div>
                 <div>
-                  <strong>HTTP-Only</strong>
-                  <span>JWT Sessions</span>
+                  <strong>Live</strong>
+                  <span>Seat Map</span>
                 </div>
                 <div>
-                  <strong>Role-Based</strong>
-                  <span>Admin Studio</span>
+                  <strong>Verified</strong>
+                  <span>Venues</span>
                 </div>
               </div>
             </div>
@@ -172,16 +172,16 @@ export function HomePage() {
             <Radio size={22} className="highlight-cyan" />
             <h3>Live Seat Availability</h3>
             <p>
-              Socket.IO rooms broadcast seat reservations and cancellations instantly to every
-              visitor viewing the same event.
+              Watch available seats update in real time as guests book or release tickets—no page
+              refresh needed.
             </p>
           </div>
           <div className="card highlight-box">
             <ShieldCheck size={22} className="highlight-pink" />
-            <h3>Concurrency-Safe Booking</h3>
+            <h3>Guaranteed Seat Locking</h3>
             <p>
-              Atomic MongoDB updates ensure two guests can never book the same seat or oversell a
-              venue.
+              Once you confirm your seats, they are reserved exclusively for you with zero
+              double-booking.
             </p>
           </div>
           <div className="card highlight-box">

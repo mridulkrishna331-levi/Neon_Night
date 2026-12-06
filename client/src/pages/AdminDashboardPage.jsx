@@ -146,7 +146,7 @@ export function AdminDashboardPage() {
             <ShieldCheck size={13} /> Admin Studio
           </span>
           <h1>Box Office Management</h1>
-          <p>Create, edit, and remove shows. All routes enforce server-side admin checks.</p>
+          <p>Create, update, and manage upcoming shows, seating, and guest bookings.</p>
         </div>
         <button type="button" className="btn btn-primary" onClick={openCreateForm}>
           <Plus size={17} /> New Event

@@ -63,7 +63,7 @@ export default function App() {
               }}
             >
               <div className="container">
-                Neon Nights Box Office · Built with React, Express, MongoDB &amp; Socket.IO
+                © {new Date().getFullYear()} Neon Nights Entertainment · All rights reserved
               </div>
             </footer>
             <LivePulsePanel />
