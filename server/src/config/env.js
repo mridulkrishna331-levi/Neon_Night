@@ -18,6 +18,20 @@ const clientOrigins = rawClientUrl
   .map(normalizeUrl)
   .filter(Boolean);
 
+const vercelProjectPattern = /^https:\/\/neon-night(?:-[a-z0-9-]+)?\.vercel\.app$/i;
+
+export function isOriginAllowed(origin) {
+  if (!origin) return true;
+  const normalized = normalizeUrl(origin);
+  if (env.allowedOrigins.includes(normalized) || env.serverUrl === normalized) {
+    return true;
+  }
+  if (!env.isProd && (normalized === 'http://localhost:5173' || normalized === 'http://127.0.0.1:5173')) {
+    return true;
+  }
+  return vercelProjectPattern.test(normalized);
+}
+
 export const env = {
   nodeEnv: process.env.NODE_ENV || 'development',
   isProd: process.env.NODE_ENV === 'production',

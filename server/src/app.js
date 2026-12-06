@@ -5,7 +5,7 @@ import cookieParser from 'cookie-parser';
 import cors from 'cors';
 import express from 'express';
 import helmet from 'helmet';
-import { env } from './config/env.js';
+import { env, isOriginAllowed } from './config/env.js';
 import { errorHandler, notFoundHandler } from './middleware/errorHandler.js';
 import { apiRateLimiter } from './middleware/rateLimiter.js';
 import authRoutes from './routes/authRoutes.js';
@@ -40,9 +40,12 @@ export function createApp() {
 
   app.use(
     cors({
-      origin: env.isProd
-        ? [...new Set([...env.allowedOrigins, env.serverUrl])]
-        : [...new Set([...env.allowedOrigins, 'http://localhost:5173', 'http://127.0.0.1:5173'])],
+      origin(origin, callback) {
+        if (isOriginAllowed(origin)) {
+          return callback(null, true);
+        }
+        return callback(new Error(`CORS blocked for origin: ${origin}`));
+      },
       credentials: true,
     })
   );

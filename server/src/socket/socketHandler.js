@@ -1,6 +1,6 @@
 import jwt from 'jsonwebtoken';
 import { Server } from 'socket.io';
-import { env } from '../config/env.js';
+import { env, isOriginAllowed } from '../config/env.js';
 import { User } from '../models/User.js';
 import { DOMAIN_EVENTS, bookingEmitter } from '../events/bookingEmitter.js';
 import { AUTH_COOKIE_NAME } from '../middleware/auth.js';
@@ -32,9 +32,12 @@ function parseCookies(cookieHeader = '') {
 export function initSocketServer(httpServer) {
   const io = new Server(httpServer, {
     cors: {
-      origin: env.isProd
-        ? [...new Set([...env.allowedOrigins, env.serverUrl])]
-        : [...new Set([...env.allowedOrigins, 'http://localhost:5173', 'http://127.0.0.1:5173'])],
+      origin(origin, callback) {
+        if (isOriginAllowed(origin)) {
+          return callback(null, true);
+        }
+        return callback(new Error(`Socket CORS blocked for origin: ${origin}`));
+      },
       credentials: true,
     },
   });
