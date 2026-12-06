@@ -10,12 +10,21 @@ const rootDir = path.resolve(__dirname, '../../..');
 dotenv.config({ path: path.join(rootDir, '.env') });
 dotenv.config({ path: path.join(rootDir, 'server/.env'), override: true });
 
+const normalizeUrl = (url = '') => url.trim().replace(/\/+$/, '');
+
+const rawClientUrl = process.env.CLIENT_URL || 'http://localhost:5173';
+const clientOrigins = rawClientUrl
+  .split(',')
+  .map(normalizeUrl)
+  .filter(Boolean);
+
 export const env = {
   nodeEnv: process.env.NODE_ENV || 'development',
   isProd: process.env.NODE_ENV === 'production',
   port: Number(process.env.PORT) || 5000,
-  clientUrl: process.env.CLIENT_URL || 'http://localhost:5173',
-  serverUrl: process.env.SERVER_URL || 'http://localhost:5000',
+  clientUrl: clientOrigins[0] || 'http://localhost:5173',
+  allowedOrigins: clientOrigins,
+  serverUrl: normalizeUrl(process.env.SERVER_URL || 'http://localhost:5000'),
   mongodbUri: process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/neon_nights',
   jwtSecret: process.env.JWT_SECRET || 'dev-only-neon-nights-secret-change-in-prod',
   jwtExpiresIn: process.env.JWT_EXPIRES_IN || '7d',

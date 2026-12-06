@@ -14,7 +14,8 @@ export function SocketProvider({ children }) {
   const [activeEventId, setActiveEventId] = useState(null);
 
   useEffect(() => {
-    const socketUrl = import.meta.env.VITE_SOCKET_URL || undefined;
+    const rawSocketUrl = (import.meta.env.VITE_SOCKET_URL || '').trim().replace(/\/+$/, '');
+    const socketUrl = rawSocketUrl || undefined;
     const socket = io(socketUrl, {
       withCredentials: true,
       transports: ['websocket', 'polling'],

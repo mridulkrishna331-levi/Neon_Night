@@ -35,8 +35,8 @@
   position: relative;
   padding: 28px;
   overflow: hidden;
-  border-color: rgba(255, 46, 147, 0.32);
-  background: linear-gradient(155deg, rgba(22, 26, 58, 0.92), rgba(11, 14, 31, 0.96));
+  border-color: rgba(255, 255, 255, 0.12);
+  background: linear-gradient(155deg, rgba(24, 24, 34, 0.96), rgba(13, 13, 19, 0.98));
 }
 
 .hero-sunset-orb {
@@ -46,9 +46,9 @@
   width: 170px;
   height: 170px;
   border-radius: 50%;
-  background: linear-gradient(180deg, #ffd166 0%, #ff6b35 45%, #ff2e93 100%);
-  opacity: 0.25;
-  filter: blur(8px);
+  background: linear-gradient(180deg, #fbbf24 0%, #f97316 50%, #e11d48 100%);
+  opacity: 0.16;
+  filter: blur(14px);
 }
 
 .hero-pass-preview {

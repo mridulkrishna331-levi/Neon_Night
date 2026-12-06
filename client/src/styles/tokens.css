@@ -1,34 +1,34 @@
 :root {
-  /* Core 1980s Miami Sunset & Deep Navy Surfaces */
-  --bg-deep: #070914;
-  --bg-base: #0b0e1f;
-  --bg-surface: #121732;
-  --bg-surface-elevated: #191f42;
-  --bg-glass: rgba(16, 20, 44, 0.82);
+  /* Core Obsidian & Charcoal Editorial Surfaces */
+  --bg-deep: #09090d;
+  --bg-base: #0f0f15;
+  --bg-surface: #15151e;
+  --bg-surface-elevated: #1d1d29;
+  --bg-glass: rgba(15, 15, 21, 0.86);
 
   /* Text Hierarchy */
-  --text-primary: #f6f7ff;
-  --text-secondary: #b6bce0;
-  --text-muted: #7f87b2;
+  --text-primary: #f8fafc;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
 
-  /* Neon & Sunset Accents */
-  --neon-pink: #ff2e93;
-  --neon-cyan: #00f0ff;
-  --neon-purple: #9d4edd;
-  --sunset-amber: #ff8c42;
-  --sunset-gold: #ffd166;
-  --success: #2ee59d;
-  --danger: #ff4d6d;
+  /* Tasteful Sunset Coral & Slate Teal Accents */
+  --neon-pink: #e11d48;
+  --neon-cyan: #38bdf8;
+  --neon-purple: #818cf8;
+  --sunset-amber: #f97316;
+  --sunset-gold: #fbbf24;
+  --success: #34d399;
+  --danger: #fb7185;
 
-  /* Gradients */
-  --grad-sunset: linear-gradient(135deg, #ff8c42 0%, #ff2e93 52%, #7b2cbf 100%);
-  --grad-neon-line: linear-gradient(90deg, #00f0ff 0%, #ff2e93 100%);
+  /* Harmonious Gradients */
+  --grad-sunset: linear-gradient(135deg, #e11d48 0%, #f97316 100%);
+  --grad-neon-line: linear-gradient(90deg, #38bdf8 0%, #e11d48 100%);
 
-  /* Borders & Glows */
-  --border-subtle: rgba(160, 174, 255, 0.16);
-  --border-neon: rgba(0, 240, 255, 0.42);
-  --glow-pink: 0 0 24px rgba(255, 46, 147, 0.28);
-  --glow-cyan: 0 0 22px rgba(0, 240, 255, 0.22);
+  /* Subtle Hairline Borders & Ambient Shadows */
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-neon: rgba(56, 189, 248, 0.35);
+  --glow-pink: 0 8px 24px rgba(225, 29, 72, 0.25);
+  --glow-cyan: 0 8px 22px rgba(56, 189, 248, 0.16);
 
   /* Typography & Radii */
   --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
@@ -37,6 +37,6 @@
 
   --radius-sm: 8px;
   --radius-md: 12px;
-  --radius-lg: 18px;
+  --radius-lg: 16px;
   --radius-pill: 999px;
 }

@@ -32,7 +32,9 @@ function parseCookies(cookieHeader = '') {
 export function initSocketServer(httpServer) {
   const io = new Server(httpServer, {
     cors: {
-      origin: env.isProd ? [env.clientUrl, env.serverUrl] : [env.clientUrl, 'http://localhost:5173'],
+      origin: env.isProd
+        ? [...new Set([...env.allowedOrigins, env.serverUrl])]
+        : [...new Set([...env.allowedOrigins, 'http://localhost:5173', 'http://127.0.0.1:5173'])],
       credentials: true,
     },
   });
